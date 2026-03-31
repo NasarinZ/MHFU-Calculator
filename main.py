@@ -1,3 +1,4 @@
+# Verison 0.1.0
 def danoVisual():
     print("Calculadora para dano para MHFU")
     while True:
